@@ -1,0 +1,7 @@
+{
+  "name": "PractCodeSegu-app",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "vue-vite"
+}
